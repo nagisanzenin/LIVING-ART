@@ -1,0 +1,14 @@
+{
+  "name": "living-art",
+  "description": "Holistic Living Art UI/UX framework for breathing, art-directed, zero-seam web experiences.",
+  "owner": {
+    "name": "Quan Duong"
+  },
+  "plugins": [
+    {
+      "name": "living-art",
+      "source": "./",
+      "description": "Holistic Living Art UI/UX framework: align all 7 visual strata—World Premise, Art-Directed AI Image Families, OKLCH Materiality, Typography, Zero-Default Controls, Living Data Viz, and Breathing Atmosphere."
+    }
+  ]
+}

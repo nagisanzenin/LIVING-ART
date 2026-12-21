@@ -1,0 +1,381 @@
+{
+  "$schema_version": "1.0.0",
+  "worlds": [
+    {
+      "id": "sulfur-nocturne",
+      "name": "Sulfur Nocturne",
+      "archetype": "Industrial Rain Telemetry",
+      "premise": "Rain-drenched brutalist telemetry observatory forged from anodized basalt, lit by sulfur storm light and rain-reflected cyan conduits.",
+      "corner_grammar": "10px architectural chamfer on primary containers/CTAs; 2px machined edges on dense telemetry cells; zero rounded SaaS pills.",
+      "typography": {
+        "display": "Barlow Condensed",
+        "reading": "Space Grotesk",
+        "telemetry": "JetBrains Mono"
+      },
+      "art_bible_prefix": "Painterly atmospheric concept art, subtle 35mm cinema film grain, matte wet-basalt brushwork, locked sulfur/cyan/vermilion triad, ZERO purple/magenta/mint, ZERO text or UI chrome.",
+      "motion": {
+        "ambient": "Pre-tiled GPU diagonal rain + static 4% film grain",
+        "detent_ms": 150,
+        "choreo_ms": 420,
+        "audio": "Procedural stereo rain bed + 24ms metallic switch detent (opt-in)"
+      },
+      "dark": {
+        "label": "Midnight Rain",
+        "bg": "#06080b",
+        "surface": "#0d1219",
+        "surface_elevated": "#141b25",
+        "ink": "#eef1f5",
+        "muted": "#92a0b0",
+        "primary": "#fcee0a",
+        "primary_ink": "#080a0d",
+        "signal": "#3ce8dc",
+        "beacon": "#f2485c",
+        "secondary": "#7aa8d6",
+        "hairline": "#1f2b38"
+      },
+      "light": {
+        "label": "Overcast Daylight",
+        "bg": "#f1efe8",
+        "surface": "#e8e5dc",
+        "surface_elevated": "#faf8f3",
+        "ink": "#12161d",
+        "muted": "#4f5866",
+        "primary": "#7a6300",
+        "primary_ink": "#faf8f3",
+        "signal": "#0b6a6a",
+        "beacon": "#b32030",
+        "secondary": "#2f577d",
+        "hairline": "#cbc7ba"
+      }
+    },
+    {
+      "id": "silver-darkroom",
+      "name": "Silver Darkroom",
+      "archetype": "Archival Silver-Gelatin Monograph",
+      "premise": "Physical photographic darkroom and archival contact-sheet monograph with hairline registration ticks and tungsten safelight.",
+      "corner_grammar": "0px razor architectural edges everywhere; hairline registration ticks.",
+      "typography": {
+        "display": "Newsreader",
+        "reading": "Source Sans 3",
+        "telemetry": "IBM Plex Mono"
+      },
+      "art_bible_prefix": "Silver-gelatin fine-art editorial photography, baryta paper grain, directional tungsten key light, deep carbon blacks, ZERO glossy 3D plastic, ZERO text.",
+      "motion": {
+        "ambient": "Static 4.5% emulsion grain + gentle aperture iris reveals",
+        "detent_ms": 120,
+        "choreo_ms": 380,
+        "audio": "Subtle mechanical camera-shutter micro-click (opt-in)"
+      },
+      "dark": {
+        "label": "Safelight Darkroom",
+        "bg": "#0a0a0b",
+        "surface": "#131315",
+        "surface_elevated": "#1c1b1e",
+        "ink": "#eceae4",
+        "muted": "#9d9991",
+        "primary": "#e29a4b",
+        "primary_ink": "#0d0b09",
+        "signal": "#c9c4b8",
+        "beacon": "#e35b52",
+        "secondary": "#8d99a6",
+        "hairline": "#28272a"
+      },
+      "light": {
+        "label": "Contact Sheet Print",
+        "bg": "#f5f2eb",
+        "surface": "#ece8de",
+        "surface_elevated": "#fbf9f4",
+        "ink": "#151412",
+        "muted": "#56524b",
+        "primary": "#7d4c17",
+        "primary_ink": "#fbf9f4",
+        "signal": "#2b3036",
+        "beacon": "#b02d24",
+        "secondary": "#4c5b69",
+        "hairline": "#d3cdc0"
+      }
+    },
+    {
+      "id": "kyoto-herbarium",
+      "name": "Kyoto Herbarium",
+      "archetype": "Botanical Ink & Washi Atlas",
+      "premise": "Handmade washi herbarium and moonlit cedar studio where botanical plates print directly into paper grain.",
+      "corner_grammar": "2px deckled archival cards + 1px ink hairlines + hanko seal accents.",
+      "typography": {
+        "display": "Cormorant Garamond",
+        "reading": "Plus Jakarta Sans",
+        "telemetry": "IBM Plex Mono"
+      },
+      "art_bible_prefix": "Fine botanical ink and mineral watercolor illustration on handmade washi fiber, restrained negative space, organic brushwork, ZERO neon, ZERO text.",
+      "motion": {
+        "ambient": "Slow dappled light drift + delicate ink-bleed reveals",
+        "detent_ms": 160,
+        "choreo_ms": 480,
+        "audio": "Soft paper-rustle micro-feedback (opt-in)"
+      },
+      "dark": {
+        "label": "Moonlit Cedar",
+        "bg": "#0b100e",
+        "surface": "#121a16",
+        "surface_elevated": "#1a2520",
+        "ink": "#eae8df",
+        "muted": "#97a39b",
+        "primary": "#6fd1b4",
+        "primary_ink": "#09120e",
+        "signal": "#e3b768",
+        "beacon": "#eb7452",
+        "secondary": "#85a8b8",
+        "hairline": "#24332c"
+      },
+      "light": {
+        "label": "Sunlit Washi",
+        "bg": "#f6f1e6",
+        "surface": "#ede6d8",
+        "surface_elevated": "#fbf8f1",
+        "ink": "#191d1a",
+        "muted": "#515a53",
+        "primary": "#1f5e48",
+        "primary_ink": "#fbf8f1",
+        "signal": "#7c5812",
+        "beacon": "#b53c1c",
+        "secondary": "#335c6e",
+        "hairline": "#d4cbb8"
+      }
+    },
+    {
+      "id": "brass-observatory",
+      "name": "Brass Observatory",
+      "archetype": "Celestial Orrery & Cartographic Telemetry",
+      "premise": "Precision astronomical observatory pairing engraved celestial reticle lines with warm instrument brass and star-chart cyan.",
+      "corner_grammar": "4px precision instrument corners + circular orbital dial indicators.",
+      "typography": {
+        "display": "Fraunces",
+        "reading": "Inter",
+        "telemetry": "JetBrains Mono"
+      },
+      "art_bible_prefix": "Architectural celestial observatory art, engraved star-map linework, warm brushed brass and deep indigo atmosphere, fine print grain, ZERO arcade sci-fi glow, ZERO text.",
+      "motion": {
+        "ambient": "Subtle slow orbital reticle rotation + fine star-dust drift",
+        "detent_ms": 140,
+        "choreo_ms": 440,
+        "audio": "Soft brass escapement tick (opt-in)"
+      },
+      "dark": {
+        "label": "Midnight Dome",
+        "bg": "#070b14",
+        "surface": "#0f1624",
+        "surface_elevated": "#172135",
+        "ink": "#ecf0f6",
+        "muted": "#91a0b8",
+        "primary": "#e5c16c",
+        "primary_ink": "#0a0d14",
+        "signal": "#6ccae0",
+        "beacon": "#e66e55",
+        "secondary": "#8fa6cc",
+        "hairline": "#22304a"
+      },
+      "light": {
+        "label": "Engraved Star Atlas",
+        "bg": "#f4f0e4",
+        "surface": "#ebe5d4",
+        "surface_elevated": "#fbf8f0",
+        "ink": "#131e30",
+        "muted": "#4c586e",
+        "primary": "#78580e",
+        "primary_ink": "#fbf8f0",
+        "signal": "#146273",
+        "beacon": "#b03922",
+        "secondary": "#3c547a",
+        "hairline": "#cfc7b2"
+      }
+    },
+    {
+      "id": "obsidian-instrument",
+      "name": "Obsidian Instrument",
+      "archetype": "Precision Hardware Faceplate",
+      "premise": "Milled anodized aluminum hardware console with silkscreened telemetry legends and one high-voltage industrial signal orange.",
+      "corner_grammar": "0px recessed hairline chassis seams + tactile circular LED pips.",
+      "typography": {
+        "display": "Space Grotesk",
+        "reading": "Inter",
+        "telemetry": "JetBrains Mono"
+      },
+      "art_bible_prefix": "Industrial product studio macro photography of matte anodized dark aluminum and precision milled hardware surfaces, crisp softbox edge light, ZERO neon purple, ZERO text.",
+      "motion": {
+        "ambient": "Minimal LED heartbeat pulse + crisp mechanical state snaps",
+        "detent_ms": 100,
+        "choreo_ms": 280,
+        "audio": "Crisp 20ms tactile hardware keyswitch click (opt-in)"
+      },
+      "dark": {
+        "label": "Anodized Carbon",
+        "bg": "#090a0c",
+        "surface": "#121418",
+        "surface_elevated": "#1a1d23",
+        "ink": "#eff1f4",
+        "muted": "#949aa6",
+        "primary": "#ff6a33",
+        "primary_ink": "#0c0a09",
+        "signal": "#45d8ca",
+        "beacon": "#f25767",
+        "secondary": "#879cb8",
+        "hairline": "#262a33"
+      },
+      "light": {
+        "label": "Brushed Aluminum",
+        "bg": "#eceee9",
+        "surface": "#e1e4dd",
+        "surface_elevated": "#f7f8f5",
+        "ink": "#15171b",
+        "muted": "#525761",
+        "primary": "#bd3a0a",
+        "primary_ink": "#f7f8f5",
+        "signal": "#0e6b64",
+        "beacon": "#b82334",
+        "secondary": "#3b5270",
+        "hairline": "#c5c9c0"
+      }
+    },
+    {
+      "id": "porcelain-atelier",
+      "name": "Porcelain Atelier",
+      "archetype": "Tactile Ceramic & Daylight Gallery",
+      "premise": "Quiet ceramic studio bathed in directional gallery daylight with stoneware warmth and cobalt underglaze.",
+      "corner_grammar": "2px gallery plate edges + generous editorial voids.",
+      "typography": {
+        "display": "Instrument Serif",
+        "reading": "Inter",
+        "telemetry": "IBM Plex Mono"
+      },
+      "art_bible_prefix": "Minimalist tactile architectural photography of hand-thrown matte porcelain and smoked stoneware in soft directional gallery light, subtle film grain, ZERO clutter, ZERO text.",
+      "motion": {
+        "ambient": "Calm sunlight shift + unhurried glide transitions",
+        "detent_ms": 160,
+        "choreo_ms": 480,
+        "audio": "Disabled by default; optional ceramic resonant chime"
+      },
+      "dark": {
+        "label": "Kiln Twilight",
+        "bg": "#121110",
+        "surface": "#1b1917",
+        "surface_elevated": "#25221f",
+        "ink": "#f1ede6",
+        "muted": "#a69e94",
+        "primary": "#7eb0f7",
+        "primary_ink": "#0c111a",
+        "signal": "#e58967",
+        "beacon": "#eb6767",
+        "secondary": "#9eb5ab",
+        "hairline": "#322e2a"
+      },
+      "light": {
+        "label": "Glazed Porcelain",
+        "bg": "#f7f5f0",
+        "surface": "#edeae2",
+        "surface_elevated": "#fcfbf8",
+        "ink": "#1c1a17",
+        "muted": "#59544d",
+        "primary": "#1d51ad",
+        "primary_ink": "#fcfbf8",
+        "signal": "#a63f1c",
+        "beacon": "#b32929",
+        "secondary": "#2f6659",
+        "hairline": "#d6d1c6"
+      }
+    },
+    {
+      "id": "terracotta-folio",
+      "name": "Terracotta Folio",
+      "archetype": "Architectural Monograph & Ledger",
+      "premise": "Sun-drenched travertine architecture paired with hairline ledger typography and baked terracotta earth tones.",
+      "corner_grammar": "0px ruled architectural folios + hairline vertical dividers.",
+      "typography": {
+        "display": "Playfair Display",
+        "reading": "Source Sans 3",
+        "telemetry": "JetBrains Mono"
+      },
+      "art_bible_prefix": "Editorial architectural photography of warm travertine stone and geometric sunlight shadows, muted terracotta and mineral limestone, Kodak Portra grain, ZERO text.",
+      "motion": {
+        "ambient": "Slow architectural shadow drift + crisp ledger line draws",
+        "detent_ms": 150,
+        "choreo_ms": 420,
+        "audio": "Subtle warm ambient room tone (opt-in)"
+      },
+      "dark": {
+        "label": "Dusk Travertine",
+        "bg": "#120e0c",
+        "surface": "#1c1613",
+        "surface_elevated": "#271f1b",
+        "ink": "#f2eae1",
+        "muted": "#aa9b8f",
+        "primary": "#ec865a",
+        "primary_ink": "#140d0a",
+        "signal": "#72becb",
+        "beacon": "#ef6767",
+        "secondary": "#bfa88a",
+        "hairline": "#362b25"
+      },
+      "light": {
+        "label": "Sunlit Travertine",
+        "bg": "#f4ede3",
+        "surface": "#eadfce",
+        "surface_elevated": "#faf5ee",
+        "ink": "#1f1814",
+        "muted": "#5c5048",
+        "primary": "#a83e18",
+        "primary_ink": "#faf5ee",
+        "signal": "#186270",
+        "beacon": "#b32424",
+        "secondary": "#6e563b",
+        "hairline": "#d4c7b5"
+      }
+    },
+    {
+      "id": "glacial-optics",
+      "name": "Glacial Optics",
+      "archetype": "Nordic Cryo-Telemetry",
+      "premise": "Precision polar research station rendered in abyssal fjord darks, optical ice refraction, and rescue-beacon amber.",
+      "corner_grammar": "4px precision Swiss bevels + subtle optical glass floating drawers.",
+      "typography": {
+        "display": "Syne",
+        "reading": "Inter",
+        "telemetry": "JetBrains Mono"
+      },
+      "art_bible_prefix": "Minimalist Nordic coastal glacial photography in overcast polar twilight, deep abyssal blue-slate and crisp ice textures, subtle analog grain, ZERO purple neon, ZERO text.",
+      "motion": {
+        "ambient": "Ultra-slow polar mist drift + crisp optical reveal",
+        "detent_ms": 130,
+        "choreo_ms": 360,
+        "audio": "Low-pass polar wind bed (opt-in)"
+      },
+      "dark": {
+        "label": "Polar Night",
+        "bg": "#060c12",
+        "surface": "#0e1721",
+        "surface_elevated": "#162331",
+        "ink": "#edf4f8",
+        "muted": "#8fa4b8",
+        "primary": "#69e2f5",
+        "primary_ink": "#061017",
+        "signal": "#f2b249",
+        "beacon": "#f25c66",
+        "secondary": "#8baed0",
+        "hairline": "#1f3245"
+      },
+      "light": {
+        "label": "Glacial Overcast",
+        "bg": "#eff4f7",
+        "surface": "#e3ebf0",
+        "surface_elevated": "#f9fbfc",
+        "ink": "#0e1b26",
+        "muted": "#4b5d6e",
+        "primary": "#096682",
+        "primary_ink": "#f9fbfc",
+        "signal": "#995704",
+        "beacon": "#b52632",
+        "secondary": "#34597a",
+        "hairline": "#c5d1da"
+      }
+    }
+  ]
+}

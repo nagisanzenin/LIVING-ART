@@ -1,0 +1,4 @@
+interface:
+  display_name: "LIVING-ART"
+  short_description: "Craft holistic, living, breathing, art-directed web UI/UX where every stratum matches the hero."
+  default_prompt: "Use LIVING-ART to author a World Bible, generate a cohesive art asset family, eliminate every hero-to-SaaS seam, and build a living, accessible web experience."

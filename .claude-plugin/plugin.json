@@ -1,0 +1,22 @@
+{
+  "name": "living-art",
+  "version": "1.0.0",
+  "description": "Holistic Living Art UI/UX framework: craft breathing, art-directed web interfaces where every stratum—from bespoke AI-generated art plates to data visualizations, controls, motion, and dual polarity—works as one seamless world.",
+  "author": {
+    "name": "Quan Duong",
+    "url": "https://github.com/nagisanzenin"
+  },
+  "homepage": "https://github.com/nagisanzenin/LIVING-ART",
+  "repository": "https://github.com/nagisanzenin/LIVING-ART",
+  "license": "MIT",
+  "keywords": [
+    "ui-ux",
+    "design-system",
+    "art-direction",
+    "living-art",
+    "data-visualization",
+    "image-generation",
+    "motion-design",
+    "web-craft"
+  ]
+}
