@@ -13,8 +13,30 @@ Most AI-built interfaces suffer from **The Seam Collapse**: a dramatic hero bann
   <img src="assets/showcase/overview-light.webp" alt="MITNC Pulse Living-Art Edition — Overcast Daylight polarity" width="49%" />
 </p>
 <p align="center">
-  <em>Flagship transformation of <strong>MITNC Pulse</strong> (live 8,016-repo dataset): Midnight Rain ↔ Overcast Daylight dual-polarity diptych, Zero-Box Bleed hero plates generated with Nano Banana, unified chamfered telemetry rail, zero <code>!important</code> overrides.</em>
+  <em>Flagship transformation of <strong>MITNC Pulse</strong> (live 8,016-repo dataset, refined through LIVING-ART's built-in 2-loop adversarial subagent critique): Midnight Rain ↔ Silver Overcast Daylight oil-impasto diptych, 6-Layer Z-axis depth, wet-specular light-spill substrates, zero <code>!important</code> overrides.</em>
 </p>
+
+---
+
+## Built-In Autonomous Critique & Improvement Loop (`v1.1.0`)
+
+Single-pass UI generation suffers from **maker's bias**. LIVING-ART ships two bundled subagents ([`agents/seam-qa-verifier.md`](agents/seam-qa-verifier.md) + [`agents/art-director-critic.md`](agents/art-director-critic.md)) and a deterministic gate evaluator ([`skills/living-art/scripts/critique_loop.py`](skills/living-art/scripts/critique_loop.py)):
+
+1. **Static Audit (`audit_living_art.py`)**: Zero-cost check before opening a browser.
+2. **Spawn `seam-qa-verifier`**: Captures live Desktop Dark/Light (`1440×900`), scrolled charts & hover readouts, sub-views, drawers, and Mobile (`390×844`).
+3. **Spawn Fresh `art-director-critic`**: Isolated context with zero maker bias; inspects rendered screenshots + optional benchmark reference, scores all 7 strata (`1–10`) under strict anti-inflation ceilings, enforces **Coherence Spread (`max − min ≤ 2.0`)**, and outputs machine-readable `CRITIQUE_REPORT` JSON with P0 blockers and image/UI prescriptions.
+4. **Loop Gate (`critique_loop.py evaluate round-*.json`)**: Emits `PASS` (all strata `≥ 8.0`, spread `≤ 2.0`, `0` P0 blockers), `ITERATE`, `STOP_CAP` (default 3 rounds), or `STOP_STAGNATION`.
+
+Full protocol & cross-platform subagent recipes (Antigravity, Claude Code, Codex): [`skills/living-art/references/critique-loop.md`](skills/living-art/references/critique-loop.md).
+
+---
+
+## Mood, Energy & 6-Layer Z-Axis Depth
+
+Technical cleanliness without atmosphere feels dead. LIVING-ART codifies three core artistic pillars in [`skills/living-art/references/mood-energy-layers.md`](skills/living-art/references/mood-energy-layers.md):
+- **MOOD (4-Axis Mood Vector)**: Chiaroscuro luminance drama, chromatic temperature, atmospheric air density, and emotional posture locked across both Dark and Light polarities.
+- **ENERGY (Voltage → Focus → Pulse → Clarity)**: Symphonic pacing from high-voltage hero impact down to calm analytical clarity—never flat everywhere, never cluttered in the hero safe zone.
+- **LAYERS (6-Layer Z-Axis Stack)**: Deep Void & Sky Spill (`L0`) → Impasto Horizon Plates & Reflection Veils (`L1`) → Mid-Air Mist & Safe-Zone Scrim (`L2`) → Wet-Specular Light-Spill Substrates (`L3`) → Crisp Data Signal (`L4`) → Attenuated Foreground Rain, Film Grain & Glass Chrome (`L5`).
 
 ---
 
@@ -100,20 +122,23 @@ python3 -m unittest discover -s tests -v
 
 ```text
 LIVING-ART/
-├── FRAMEWORK.md                           # Full 7-Strata treatise & AI Image-Gen pipeline
+├── FRAMEWORK.md                           # Full 7-Strata + Mood/Energy/Layers + Critique Loop treatise
 ├── FAILURE_MODES.md                       # The 10 Seam Collapses + concrete guards
+├── agents/
+│   ├── art-director-critic.md             # Cold-eye 7-Strata adversarial critic subagent
+│   └── seam-qa-verifier.md                # Multi-viewport live browser QA subagent
 ├── plugin.json · gemini-extension.json    # Antigravity & Gemini CLI manifests
 ├── .claude-plugin/ · .codex-plugin/       # Claude Code & Codex manifests
 ├── .agents/plugins/marketplace.json       # Universal Agent Marketplace manifest
 ├── skills/living-art/
-│   ├── SKILL.md                           # Lean progressive-disclosure skill
+│   ├── SKILL.md                           # Lean progressive-disclosure skill with mandatory critique loop
 │   ├── agents/openai.yaml                 # Codex skill UI card
 │   ├── assets/worlds.json                 # 8 verified dual-polarity Living Worlds
-│   ├── references/                        # strata, image-direction, worlds, data-and-controls, motion-and-atmosphere, critique
-│   └── scripts/audit_living_art.py        # Automated 6-gate seam & WCAG contrast auditor
+│   ├── references/                        # strata, mood-energy-layers, image-direction, worlds, data-and-controls, motion-and-atmosphere, critique, critique-loop
+│   └── scripts/                           # audit_living_art.py + critique_loop.py
 ├── rules/                                 # Compiled scoped rules (via scripts/build_rules.py)
 ├── docs/                                  # Standalone & GitHub Pages MITNC Pulse Living-Art showcase
-└── tests/test_living_art.py               # Automated verification suite
+└── tests/test_living_art.py               # Automated verification suite (6/6 checks)
 ```
 
 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).

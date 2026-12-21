@@ -80,7 +80,18 @@ Now every table header, panel border, tooltip, and hover wash shares the exact c
 
 ---
 
-## 4. Visual Inspection & Optimization Gate
+## 4. Cinematic Focal Drama & Anti-Muddy Art Law (Critical!)
+
+A technically clean image can still **fail aesthetically** if it looks muddy, zoomed too far out, or emotionally timid. Before accepting any generated hero plate, enforce these four art-director laws:
+
+1. **Close-Up Heroic Scale Over Generic Wide Shots**: Whenever a hero plate features a figure, sculpture, or architectural landmark, frame it with **bold cinematic presence** (e.g., shoulder-up close-up occupying 35–48% of the right frame height) rather than shrinking the subject into a tiny corner figure standing on a generic balcony.
+2. **High-Dynamic-Range Chiaroscuro — Zero Muddy Midtones**: Pure electric sky/key light (`#FCEE0A`, crisp sunlit alabaster, incandescent tungsten) MUST collide dramatically with deep velvety jet-black shadows (`#040608`). Reject murky greenish-brown / olive-mustard skies immediately and regenerate with explicit *"high-contrast chiaroscuro, luminous pure key glow, zero muddy brown/olive midtone fog"*.
+3. **Visceral Painterly Energy Over Stiff Vector/Game-Asset Renders**: Prompt expressive brushwork, wet specular highlights, wind motion, dramatic silhouettes, and authentic optical lens bloom—never sterile 3D game-level hallways or flat comic-book outlines unless explicitly requested.
+4. **Regenerate, Never Band-Aid**: If the independent `art-director-critic` scores Stratum 2 `< 8/10`, **regenerate the image with tightened camera/lighting/chroma direction**. Never hide a weak image behind CSS blur or extra UI boxes.
+
+---
+
+## 5. Visual Inspection & Optimization Gate
 
 1. **Always visually inspect every generated image** (via `read_file` or image viewer) BEFORE wiring it into CSS:
    - Did any garbled AI text or watermark sneak in? → Regenerate immediately.

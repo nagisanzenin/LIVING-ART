@@ -45,6 +45,7 @@ LIVING-ART stands on five battle-tested disciplines translated into executable w
 All seven strata are locked simultaneously inside a single **`WORLD_BIBLE`** before a line of UI code is written. Detailed engineering specifications live in [`skills/living-art/references/`](skills/living-art/references/):
 
 - [`strata.md`](skills/living-art/references/strata.md) — The 7-Strata Alignment Model & `WORLD_BIBLE` contract.
+- [`mood-energy-layers.md`](skills/living-art/references/mood-energy-layers.md) — Setting the **Mood**, directing **Energy** pacing, and architecting the **6-Layer Z-Axis Stack** (ambient sky spill, horizon veils, wet-specular light-catching substrates, attenuated foreground air).
 - [`image-direction.md`](skills/living-art/references/image-direction.md) — AI Image-Gen Art Direction Playbook (Gemini/Nano Banana + Codex/GPT-Image, safe zones, Zero-Box Bleed, OKLCH extraction).
 - [`worlds.md`](skills/living-art/references/worlds.md) + [`worlds.json`](skills/living-art/assets/worlds.json) — 8 complete dual-polarity Living World archetypes with verified WCAG/APCA contrast tokens.
 - [`data-and-controls.md`](skills/living-art/references/data-and-controls.md) — World-native charts, Sankey flows, sparklines, tables, and custom controls.
@@ -64,8 +65,13 @@ Traditional CSS design systems had only solid fills, linear gradients, and stock
 
 ---
 
-## 4. Verification Over Vibes
+## 4. Built-In Adversarial Critique & Improvement Loop
 
-Aesthetic claims are tested against two concrete mechanisms:
-1. **Programmatic Seam & Contrast Auditor** (`python3 skills/living-art/scripts/audit_living_art.py`): Verifies every palette pair in `worlds.json` meets WCAG 2.2 AA (`≥ 4.5:1` body, `≥ 3:1` UI/accents) and audits HTML/CSS bundles for raw OS `<select>`, rogue Chart.js/Tailwind colors, `!important` archeology, hardcoded chart `Arial`, missing `tabular-nums`, missing `prefers-reduced-motion`, corner-radius drift, and broken image paths.
-2. **Multi-Fold Visual Sweep**: Real rendered browser verification across desktop (`1440×900`) and mobile (`390×844`), in BOTH Dark and Light polarities, across scroll folds (`0%`, `40%`, `85%`), sub-views, and open tooltips/drawers.
+Single-pass UI generation fails because of **maker's bias**: the agent that wrote the code rationalizes muddy hero art, cluttered chrome, or weak lower folds. LIVING-ART ships two bundled subagents (`agents/seam-qa-verifier.md` and `agents/art-director-critic.md`) plus a deterministic gate evaluator (`skills/living-art/scripts/critique_loop.py`):
+
+1. **Static Audit (`audit_living_art.py`)**: Zero-cost check verifying WCAG 2.2 AA contrast, zero stock chart leaks, zero `!important` archeology, styled controls, and reduced-motion rules.
+2. **Multi-Viewport Browser QA (`seam-qa-verifier`)**: Captures live Desktop Dark, Desktop Light, scrolled charts/hover HUD, sub-views, drawers, and Mobile (`390×844`).
+3. **Cold-Eye Art Direction Critique (`art-director-critic`)**: Spawned in an isolated context with ONLY the `WORLD_BIBLE`, live screenshots, and any benchmark reference. Scores all 7 strata (`1–10`) under strict anti-inflation ceilings and outputs `CRITIQUE_REPORT` JSON.
+4. **Objective Loop Gate (`critique_loop.py`)**: Ships (`PASS`) only when every stratum `≥ 8.0`, **Coherence Spread `max − min ≤ 2.0`**, and `0` P0 blockers. Otherwise emits `ITERATE` (fixing all P0s and regenerating weak imagery first), bounded by `max_rounds = 3` and stagnation detection (`Δmean < 0.4`).
+
+See [`skills/living-art/references/critique-loop.md`](skills/living-art/references/critique-loop.md) for cross-platform invocation recipes (Antigravity, Claude Code, Codex, and single-agent fallback).
