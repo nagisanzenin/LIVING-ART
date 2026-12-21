@@ -8,7 +8,7 @@ description: >-
   Activate when designing, building, or redesigning web pages, dashboards,
   interactive stories, or web applications where aesthetic coherence and
   pleasure to browse matter.
-license: MIT
+license: LicenseRef-MITNC-1.0
 ---
 
 # LIVING-ART

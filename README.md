@@ -116,4 +116,4 @@ LIVING-ART/
 └── tests/test_living_art.py               # Automated verification suite
 ```
 
-MIT License.
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
