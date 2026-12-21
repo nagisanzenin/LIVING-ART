@@ -3,7 +3,7 @@
 
 Usage:
   python3 audit_living_art.py --check-worlds [path/to/worlds.json]
-  python3 audit_living_art.py <path/to/index.html-or-dir> [--strict]
+  python3 audit_living_art.py <path/to/index.html-or-dir> [--single-theme] [--json]
 """
 
 from __future__ import annotations
@@ -105,7 +105,7 @@ def strip_css_comments(css: str) -> str:
     return re.sub(r"/\*.*?\*/", "", css, flags=re.DOTALL)
 
 
-def audit_bundle(target: pathlib.Path) -> dict[str, Any]:
+def audit_bundle(target: pathlib.Path, *, single_theme: bool = False) -> dict[str, Any]:
     html_files: list[pathlib.Path] = []
     css_chunks: list[str] = []
     html_chunks: list[str] = []
@@ -166,7 +166,7 @@ def audit_bundle(target: pathlib.Path) -> dict[str, Any]:
 
     # Check dual-polarity presence
     has_light_theme = bool(re.search(r'data-theme\s*=\s*["\']?light', full_css, re.IGNORECASE))
-    if not has_light_theme:
+    if not single_theme and not has_light_theme:
         add("Gate 4: Dual-Polarity Continuity", "WARN", "No `[data-theme='light']` polarity tokens found in CSS.")
 
     # Gate 5: Asset integrity (broken local relative images)
@@ -201,6 +201,7 @@ def main(argv: list[str]) -> int:
     parser.add_argument("target", nargs="?", help="HTML/CSS file or directory to audit")
     parser.add_argument("--check-worlds", action="store_true", help="Validate worlds.json schema and WCAG contrast pairs")
     parser.add_argument("--json", action="store_true", help="Emit JSON output")
+    parser.add_argument("--single-theme", action="store_true", help="Skip the missing light theme warning for intentionally single-theme interfaces")
     args = parser.parse_args(argv)
 
     script_dir = pathlib.Path(__file__).resolve().parent
@@ -225,7 +226,7 @@ def main(argv: list[str]) -> int:
         parser.print_help()
         return 2
 
-    report = audit_bundle(pathlib.Path(args.target))
+    report = audit_bundle(pathlib.Path(args.target), single_theme=args.single_theme)
     if args.json:
         print(json.dumps(report, indent=2))
     else:

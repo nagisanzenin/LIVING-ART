@@ -17,7 +17,13 @@ Never assume a page is cohesive because the hero looks impressive. Run both the 
 
 ---
 
-## Worked Case Study: Transforming `MITNC Pulse`
+## MITNC Pulse in production
+
+The approved dark-only design kept the distant skyline, the character’s gaze toward the tower and the existing palette. It used short bursts of signal interference, steady reading surfaces and an inline opt-in player. See the [motion guide](./motion-and-atmosphere.md) for timing and QA.
+
+## Earlier MITNC Pulse concept study
+
+This alternative explores a paired day and night design. Its assets, palette and audio choices are examples.
 
 A surgical before/after audit of `mitncpulse.dev` (real snapshot: `8,016` active repos, `135,658` stars, `4,582` migrated, `117` born):
 

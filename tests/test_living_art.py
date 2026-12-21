@@ -6,6 +6,7 @@ import json
 import pathlib
 import subprocess
 import sys
+import tempfile
 import unittest
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -67,6 +68,22 @@ class LivingArtTests(unittest.TestCase):
         self.assertTrue(showcase.exists(), "Missing docs/index.html showcase")
         report = audit_living_art.audit_bundle(showcase)
         self.assertTrue(report["passed"], f"Showcase seam audit failed: {report['findings']}")
+
+    def test_single_theme_preserves_accessibility_checks(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            css = pathlib.Path(directory) / "ui.css"
+            css.write_text("body { font-variant-numeric: tabular-nums }")
+            default = audit_living_art.audit_bundle(css)
+            single = audit_living_art.audit_bundle(css, single_theme=True)
+            self.assertEqual(default["warn_count"], 1)
+            self.assertEqual(single["warn_count"], 0)
+            self.assertEqual(single["fail_count"], default["fail_count"])
+            self.assertFalse(single["passed"])
+            css.write_text(css.read_text() + """
+                :focus-visible { outline: 2px solid currentColor }
+                @media (prefers-reduced-motion: reduce) { .rain { animation: none } }
+            """)
+            self.assertTrue(audit_living_art.audit_bundle(css, single_theme=True)["passed"])
 
     def test_bundled_critic_agents_exist(self) -> None:
         for name in ("art-director-critic.md", "seam-qa-verifier.md"):

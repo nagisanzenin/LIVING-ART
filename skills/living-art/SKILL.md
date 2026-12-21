@@ -23,6 +23,18 @@ A gorgeous artwork that lags or hides data fails. A fast, clean SaaS grid bolted
 
 ---
 
+## Use examples as references
+
+Start with the user's main action, the real data and the most important screen size. The bundled demos, screenshots and worked examples illustrate the principles. Choose the composition, hierarchy, copy and interaction model for this project independently. Reuse individual assets only where they fit the new composition. Follow a reference closely when the user explicitly asks for that.
+
+Before settling on a layout, consider a second composition with a different focal point or reading order. Compare how quickly a viewer can answer the primary question and reach the next action on desktop and mobile. Keep the stronger composition. Check the result with long names, actual values, empty or delayed data and a returning visitor. Keep simulated events and placeholder metrics out of live views. Every prominent control should lead to a working action and each chart drill-down should preserve its filters and time range.
+
+## Preserve approved direction
+
+For an iteration, record what the user wants to keep. Preserve the approved viewpoint, gaze, landmark, negative space and reading order when adjusting an effect. Apply all theme and asset requirements below only to the modes in scope. A single-theme brief needs one complete world. Keep the existing art when it already serves the composition.
+
+For motion requests, identify what physically changes. Grain changes texture. Electronic interference briefly displaces parts of the actual picture. Music can modulate light while labels and hit targets stay still. Use the [motion guide](./references/motion-and-atmosphere.md) to choose the effect and verify its recovery. Apply a motif only where it supports the focal hierarchy.
+
 ## Mandatory Protocol (Follow in Order)
 
 ### 1. Author the World Contract (`WORLD_BIBLE`) Before Writing Code
@@ -41,15 +53,15 @@ Never design top-down in CSS patches. Every stratum below inherits tokens from t
 
 ### 2. Never Cut (Hard Invariants)
 - **Contrast over art**: WCAG 2.2 AA (`≥ 4.5:1` body, `≥ 3:1` display/UI) and APCA (`Lc ≥ 60` body) enforced via negative-space safe zones or atmospheric scrims.
-- **Compositor-only motion**: Animate `transform`, `opacity`, and `clip-path` only; never fight `pointermove` rAF with CSS `transition: transform`.
+- **Motion performance**. Prefer transforms and opacity for continuous motion. Keep custom canvas work local and time-limited. Avoid CSS transitions on transforms driven by pointer rAF.
 - **Decoupled reduced-motion**: Pausing ambient atmosphere (`prefers-reduced-motion` or pause toggle) MUST NEVER disable `:hover`, `:focus-visible`, or interactive state feedback.
 - **Native ergonomics**: Never hijack scroll inertia or `⌘F`; preserve native `<a>` deep-links, keyboard focus rings (in-world hue), and `≥ 44px` touch targets.
 - **Zero AI text inside images**: Typography lives exclusively in crisp DOM/SVG over prompted safe zones.
 
 ### 3. Verify & Run the Autonomous Critique Loop Before Shipping (Mandatory)
 Never ship a first-pass UI on maker's bias alone. Run a closed-loop critique cycle (see [`references/critique-loop.md`](./references/critique-loop.md)):
-1. **Static Gate**: Run [`scripts/audit_living_art.py`](./scripts/audit_living_art.py) against your HTML/CSS bundle and fix every `FAIL` before opening the browser.
-2. **Spawn Live Browser QA (`seam-qa-verifier`)**: Capture rendered screenshots across Desktop Dark (`1440×900`), Desktop Light (`1440×900`), scrolled chart/table folds (`40%`, `85%`), interactive hover/tooltip/drawer states, sub-views, and Mobile (`390×844`).
+1. **Static Gate**: Run [`scripts/audit_living_art.py`](./scripts/audit_living_art.py) against your HTML/CSS bundle (add `--single-theme` for an intentionally single-theme project) and fix every `FAIL` before opening the browser.
+2. **Spawn Live Browser QA (`seam-qa-verifier`)**: Capture rendered screenshots across each supported desktop theme (`1440×900`), scrolled chart/table folds (`40%`, `85%`), interactive hover/tooltip/drawer states, sub-views, and Mobile (`390×844`).
 3. **Spawn Fresh Cold-Eye Critic (`art-director-critic`)**: In an **isolated subagent context** (never self-grade in your own context!), pass ONLY the `WORLD_BIBLE`, screenshots, and any benchmark reference. Collect its structured `CRITIQUE_REPORT` JSON scoring all 7 strata (`1–10`) with anti-inflation ceilings.
 4. **Evaluate & Loop**: Run [`scripts/critique_loop.py`](./scripts/critique_loop.py) (`evaluate round-*.json`).
    - **PASS Gate**: Every stratum `≥ 8.0/10`, **Coherence Spread `max − min ≤ 2.0`**, and **0 P0 blockers**.
@@ -64,6 +76,6 @@ Never ship a first-pass UI on maker's bias alone. Run a closed-loop critique cyc
 - [`references/image-direction.md`](./references/image-direction.md) — AI Image-Gen Art Direction Playbook (Cinematic Focal Drama, safe zones, diptychs, Zero-Box Bleed, OKLCH extraction).
 - [`references/worlds.md`](./references/worlds.md) + [`assets/worlds.json`](./assets/worlds.json) — 8 complete Dual-Polarity Living World directions & remix rules.
 - [`references/data-and-controls.md`](./references/data-and-controls.md) — World-native charts, flows, tables, and zero-default control recipes.
-- [`references/motion-and-atmosphere.md`](./references/motion-and-atmosphere.md) — 2025–2026 motion choreography, ambient canvases, and procedural Web Audio.
+- [`references/motion-and-atmosphere.md`](./references/motion-and-atmosphere.md) — Grain, electronic interference, motion timing, beat sync and opt-in audio.
 - [`references/critique.md`](./references/critique.md) — 6-Gate Seam Audit checklist & the MITNC Pulse worked transformation.
 - [`references/critique-loop.md`](./references/critique-loop.md) — Autonomous Subagent Critique & Improvement Loop protocol (`seam-qa-verifier` + `art-director-critic` + `critique_loop.py`).
